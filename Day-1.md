@@ -3,3 +3,5 @@
 * setup Github account + repo/wiki
 * never put spaces in file names.
 * save all files to desktop/work
+* python string methods: https://www.w3schools.com/python/python_ref_string.asp
+* if() elif() else()

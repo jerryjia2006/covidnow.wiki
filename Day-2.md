@@ -11,3 +11,4 @@
 > 1. write `fileobj = open("test.csv","r")`
 > 2. never leave `fileobj` open for too long
 ## Code to convert csv to json:
+https://github.com/mdjhoel/summercovid/blob/master/dashboard/js/readtest.py

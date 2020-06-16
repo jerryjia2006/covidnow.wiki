@@ -9,5 +9,6 @@
 > 2. input data lines from JHU data set into a .csv file in IDLE
 ## When opening a python file:
 > write `fileobj = open("test.csv","r")`
+> never leave `fileobj` open for too long
 
 

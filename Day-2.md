@@ -7,5 +7,7 @@
 ## collecting data set:
 > 1. use .csv(comma separated values)
 > 2. input data lines from JHU data set into a .csv file in IDLE
+## When opening a python file:
+> write `fileobj = open("test.csv","r")`
 
 

@@ -11,7 +11,7 @@
 > 1. write `fileobj = open("test.csv","r")`
 > 2. never leave `fileobj` open for too long
 ## example Code to convert csv to json:
-`fileobj = open("test.csv","r") #r,w, or a are the options
+> `fileobj = open("test.csv","r") #r,w, or a are the options
 datalist = fileobj.readlines()
 fileobj.close()
 

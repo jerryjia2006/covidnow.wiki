@@ -6,6 +6,6 @@
 > 4. Cmd-F to search for keywords.
 ## collecting data set:
 > 1. use .csv(comma separated values)
-> input data lines from JHU data set into a .csv file in IDLE
+> 2. input data lines from JHU data set into a .csv file in IDLE
 
 

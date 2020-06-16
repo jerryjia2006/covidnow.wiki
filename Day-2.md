@@ -3,4 +3,6 @@
 > 1. go to this link:https://github.com/CSSEGISandData/COVID-19/tree/master/csse_covid_19_data/csse_covid_19_daily_reports
 > 2. chose the day of data
 > 3. go to raw data to use data sets.
+> 4. Cmd-F to search for keywords.
+
 

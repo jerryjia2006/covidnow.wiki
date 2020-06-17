@@ -4,3 +4,8 @@
 
 ## IDE:
 integrated development environment
+### features:
+* line numbering
+* access to files
+* code competion
+

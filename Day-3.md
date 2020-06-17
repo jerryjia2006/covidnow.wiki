@@ -16,5 +16,5 @@ CSS: artist - cascading style sheets
 
 Javascript: wizard - well ... it's javascript
 
-either one cannot exist without the other.
+### * either one cannot exist without the other.
 

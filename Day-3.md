@@ -18,3 +18,5 @@ Javascript: wizard - well ... it's javascript
 
 ### * either one cannot exist without the other.
 
+* `index.html` is the default home page name for a website
+

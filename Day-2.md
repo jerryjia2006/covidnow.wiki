@@ -12,6 +12,7 @@
 > 2. never leave `fileobj` open for too long
 ## Code to convert csv to json:
 CSV = comma separated values
+json = JavaScript object notation
 ```
 fileopen = open("06-15-2020.csv","r")
 delfirst = fileopen.readline() # skip over titles

@@ -21,10 +21,10 @@ Javascript: wizard - well ... it's javascript
 * `index.html` is the default home page name for a website
 
 ## HTML:
-* <h1> tag is for the first heading
-* <p> tag is for paragraph
-* <a> tag is for link
-* <img> tag is to insert an image
+* `<h1>`tag is for the first heading
+* `<p>` tag is for paragraph
+* `<a>` tag is for link
+* `<img>` tag is to insert an image
 
 ## CSS:
 * class - select a section of HTML to style

@@ -11,4 +11,27 @@
 > 1. write `fileobj = open("test.csv","r")`
 > 2. never leave `fileobj` open for too long
 ## Code to convert csv to json:
+CSV = comma separated values
+```
+fileopen = open("06-15-2020.csv","r")
+delfirst = fileopen.readline() # skip over titles
+lines = fileopen.readlines()
+fi.close()
+
+conflist = []
+for line in lines:
+    templist = line.split(",")
+    pname = templist[2]
+    cname = templist[3]
+    date = templist[4]
+    lat = templist[5]
+    lon = templist[6]
+    conf = int(templist[7])
+    conflist.append({"pname":pname,"cname":cname,"confirmed":conf, "lat":lat, "lon": lon})
+
+conflist.sort(key=lambda s: s['confirmed'], reverse=True)
+fo = open("06-15-2020.js","w")
+fo.write("data = " + str(conflist))
+fo.close()
+```
 https://github.com/mdjhoel/summercovid/blob/master/dashboard/js/readtest.py

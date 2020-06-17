@@ -9,3 +9,10 @@ integrated development environment
 * access to files
 * code competion
 
+## Website languages:
+HTML: Builder - Hypertext Markup Language
+CSS: artist - cascading style sheets
+Javascript: wizard - well ... it's javascript
+
+either one cannot exist without the other.
+

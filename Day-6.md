@@ -12,13 +12,16 @@ string:
 
 
 Int:
-'age = 13'
+`age = 13`
 
 Boolean:
 `isOld = false;`
 
 array:
 `data = ['joe','bob','smith']`
+
+To extract an element from the array:
+`data[0];// index value start at 0 not 1`
 
 
 
